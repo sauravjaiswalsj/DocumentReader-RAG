@@ -1,0 +1,2 @@
+{"text":"Acme Financial Holdings reported FY2025 revenue of $4.8 billion, up 12% year over year.","entities":[{"label":"ORGANIZATION","text":"Acme Financial Holdings"},{"label":"DATE","text":"FY2025"},{"label":"REVENUE","text":"revenue of $4.8 billion"},{"label":"PERCENTAGE","text":"12%"}]}
+{"text":"EBITDA was $1.1 billion and net income reached $620 million.","entities":[{"label":"EBITDA","text":"EBITDA was $1.1 billion"},{"label":"NET_INCOME","text":"net income reached $620 million"}]}

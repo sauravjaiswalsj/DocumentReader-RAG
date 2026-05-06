@@ -1,0 +1,1 @@
+# Runtime is dependency-free. This file is present so Vercel detects Python cleanly.
